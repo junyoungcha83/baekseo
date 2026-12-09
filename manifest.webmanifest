@@ -1,6 +1,6 @@
 {
-  "name": "궁금 백서",
-  "short_name": "궁금 백서",
+  "name": "백서",
+  "short_name": "백서",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#0b1020",

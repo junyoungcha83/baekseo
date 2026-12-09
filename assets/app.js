@@ -1,4 +1,4 @@
-// 궁금 백서 — 배우고 싶은 것·궁금한 것을 주제별 카드로 정리하는 앱(카드도감과 같은 구성: 홈 → 주제 → 분야 → 카드 넘기기)
+// 백서 — 배우고 싶은 것·궁금한 것을 주제별 카드로 정리하는 앱(카드도감과 같은 구성: 홈 → 주제 → 분야 → 카드 넘기기)
 // 주제 하나 = assets/topics/<id>.js 파일 하나. 그 파일이 TOPICS.push({...}) 로 등록한다(형식은 아래 renderCard 참고).
 // 원칙: 출처가 있는 내용만 쓰고, 카드마다 출처를 단다. 수치·주장은 출처에 있는 그대로.
 const BUILD = 'v1';
@@ -19,10 +19,10 @@ const go = (h) => { location.hash = h; };
 addEventListener('hashchange', route);
 
 function renderHome() {
-  document.title = '궁금 백서';
+  document.title = '백서';
   const count = (t) => t.sections.reduce((n, s) => n + s.cards.length, 0);
   APP.innerHTML = `<div class="home">
-    <h1>📖 궁금 백서 <sup class="ver">${BUILD}</sup></h1>
+    <h1>📖 백서 <sup class="ver">${BUILD}</sup></h1>
     <p class="home-sub">배우고 싶은 것, 궁금한 것을<br>주제별 카드로 차근차근 정리해 둔 백서예요.</p>
     <div class="home-grid">
       ${TOPICS.map((t) => `<button class="home-card" data-t="${t.id}"><span class="hc-emo">${t.emo}</span><b>${esc(t.name)}</b><small>${esc(t.sub)} · 카드 ${count(t)}장</small></button>`).join('')}
@@ -32,7 +32,7 @@ function renderHome() {
 }
 
 function renderTopic(t) {
-  document.title = t.name + ' · 궁금 백서';
+  document.title = t.name + ' · 백서';
   APP.innerHTML = `<div class="bar"><button class="bar-btn" id="back">‹ 홈</button><div class="bar-title">${t.emo} ${esc(t.name)}</div></div>
     <div class="topic-hero"><div class="emo">${t.emo}</div><p>${t.intro}</p></div>
     <div class="sec-list">${t.sections.map((s) => `<button class="sec-tile" data-s="${s.id}"><span class="emo">${s.emo}</span><span><b>${esc(s.name)}</b><small>${esc(s.sub)} · ${s.cards.length}장</small></span><span class="go">›</span></button>`).join('')}</div>`;
