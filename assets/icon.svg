@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0b1020"/>
+  <rect x="96" y="104" width="320" height="304" rx="28" fill="#7c5cff"/>
+  <rect x="96" y="104" width="160" height="304" rx="28" fill="#a78bfa"/>
+  <rect x="244" y="104" width="24" height="304" fill="#4c1d95"/>
+  <circle cx="352" cy="200" r="20" fill="#fde047"/>
+  <text x="176" y="300" font-family="Apple SD Gothic Neo, sans-serif" font-size="150" font-weight="900" fill="#0b1020" text-anchor="middle">?</text>
+  <rect x="300" y="250" width="90" height="14" rx="7" fill="#ede9fe"/>
+  <rect x="300" y="285" width="90" height="14" rx="7" fill="#ede9fe"/>
+  <rect x="300" y="320" width="60" height="14" rx="7" fill="#ede9fe"/>
+</svg>
