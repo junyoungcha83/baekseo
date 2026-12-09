@@ -1,7 +1,7 @@
 // 백서 — 배우고 싶은 것·궁금한 것을 주제별 카드로 정리하는 앱(카드도감과 같은 구성: 홈 → 주제 → 분야 → 카드 넘기기)
 // 주제 하나 = assets/topics/<id>.js 파일 하나. 그 파일이 TOPICS.push({...}) 로 등록한다(형식은 아래 renderCard 참고).
 // 원칙: 출처가 있는 내용만 쓰고, 카드마다 출처를 단다. 수치·주장은 출처에 있는 그대로.
-const BUILD = 'v1';
+const BUILD = 'v2';
 const TOPICS = [];
 const APP = document.getElementById('app');
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
