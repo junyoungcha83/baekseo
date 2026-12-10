@@ -124,3 +124,4 @@ table.tbl{border-collapse:collapse;width:100%;font-size:.82rem;min-width:320px}
 /* 그림 글자: 어떤 바탕 위에서도 읽히게 어두운 테두리 */
 .fig svg text{paint-order:stroke;stroke:#0b1020;stroke-width:3px;stroke-linejoin:round}
 .fig svg text[fill="#7c2d12"]{stroke:#f2c39b;stroke-width:2px}
+.tbl th,.tbl td{word-break:keep-all}
